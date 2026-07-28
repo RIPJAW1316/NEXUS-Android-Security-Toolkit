@@ -1,0 +1,112 @@
+# ============================================================
+# Nexus Android Security Toolkit — .gitignore
+# ============================================================
+
+# -----------------------------------------------
+# Android Studio / IntelliJ IDEA
+# -----------------------------------------------
+*.iml
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# -----------------------------------------------
+# Gradle Build System
+# -----------------------------------------------
+.gradle/
+.kotlin/
+/build/
+/app/build/
+**/build/
+local.properties
+*.properties.bak
+
+# -----------------------------------------------
+# Build Outputs — APKs, AABs, Archives
+# -----------------------------------------------
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# -----------------------------------------------
+# NDK / CMake Native Build
+# -----------------------------------------------
+.externalNativeBuild/
+.cxx/
+
+# -----------------------------------------------
+# Android Signing Keys & Keystores
+# -----------------------------------------------
+*.jks
+*.keystore
+*.p12
+*.pfx
+debug.keystore
+release.keystore
+my-upload-key.jks
+
+# -----------------------------------------------
+# Sensitive Configuration & Secrets
+# -----------------------------------------------
+.env
+*.env
+google-services.json
+GoogleService-Info.plist
+
+# -----------------------------------------------
+# Profiling & Debugging Artifacts
+# -----------------------------------------------
+*.hprof
+captures/
+/captures/
+
+# -----------------------------------------------
+# CI/CD & Cloud Credentials
+# -----------------------------------------------
+.firebase/
+service-account.json
+*-service-account*.json
+keystore.jks
+
+# -----------------------------------------------
+# macOS System Files
+# -----------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# -----------------------------------------------
+# Windows System Files
+# -----------------------------------------------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------
+# Linux System Files
+# -----------------------------------------------
+*~
+
+# -----------------------------------------------
+# Editor Swap / Temp Files
+# -----------------------------------------------
+*.swp
+*.swo
+*.orig
+*.bak
+*.tmp
+
+# -----------------------------------------------
+# Test Outputs & Reports
+# -----------------------------------------------
+/app/src/test/screenshots/
+test-results/
